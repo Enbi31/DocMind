@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "category": "easy",
+    "question": "What is the course code and title of the Introduction to Artificial Intelligence course?",
+    "expected_answer": "PC202 - Introduction of Artificial Intelligence",
+    "expected_keywords": ["pc202", "artificial intelligence"]
+  },
+  {
+    "id": 2,
+    "category": "easy",
+    "question": "How many credits are assigned to the Design Thinking course (HS104)?",
+    "expected_answer": "1 credit (L:0, T:0, P:2)",
+    "expected_keywords": ["1", "hs104", "design thinking"]
+  },
+  {
+    "id": 3,
+    "category": "easy",
+    "question": "What is the credit distribution (L-T-P) for PC202 Introduction of Artificial Intelligence?",
+    "expected_answer": "3 credits (L:3, T:0, P:0)",
+    "expected_keywords": ["3", "l: 3", "3"]
+  },
+  {
+    "id": 4,
+    "category": "easy",
+    "question": "What degree program is this AICTE Model Curriculum designed for?",
+    "expected_answer": "UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science)",
+    "expected_keywords": ["computer science", "artificial intelligence", "data science"]
+  },
+  {
+    "id": 5,
+    "category": "easy",
+    "question": "What course category does HS104 Design Thinking belong to?",
+    "expected_answer": "HS (Humanities and Social Sciences)",
+    "expected_keywords": ["hs", "humanities"]
+  },
+  {
+    "id": 6,
+    "category": "easy",
+    "question": "What course category does PC202 Introduction of Artificial Intelligence belong to?",
+    "expected_answer": "PC (Professional Core)",
+    "expected_keywords": ["pc", "professional core"]
+  },
+  {
+    "id": 7,
+    "category": "easy",
+    "question": "Which programming languages or foundational computing subjects are included in the early semesters?",
+    "expected_answer": "Programming for Problem Solving / Python / Data Structures",
+    "expected_keywords": ["programming", "python", "data structures", "c"]
+  },
+  {
+    "id": 8,
+    "category": "easy",
+    "question": "Does the curriculum include a course on Machine Learning?",
+    "expected_answer": "Yes, Machine Learning is part of the AI & DS curriculum.",
+    "expected_keywords": ["machine learning", "yes"]
+  },
+  {
+    "id": 9,
+    "category": "easy",
+    "question": "Does the curriculum include Universal Human Values (UHV) or ethics-related courses?",
+    "expected_answer": "Yes, Universal Human Values is included.",
+    "expected_keywords": ["human values", "uhv", "ethics", "yes"]
+  },
+  {
+    "id": 10,
+    "category": "easy",
+    "question": "What is the total number of credits recommended for the B.Tech degree in this AICTE curriculum?",
+    "expected_answer": "Around 160 credits (verify exact number in document).",
+    "expected_keywords": ["160", "credits"]
+  },
+  {
+    "id": 11,
+    "category": "difficult",
+    "question": "What are the main course objectives of Introduction of Artificial Intelligence?",
+    "expected_answer": "Introduce basic principles, techniques, and applications of AI.",
+    "expected_keywords": ["principles", "techniques", "applications", "intelligence"]
+  },
+  {
+    "id": 12,
+    "category": "difficult",
+    "question": "How does the curriculum integrate practical lab work with theory across core AI and Data Science courses?",
+    "expected_answer": "Through dedicated practical (P) credit hours, lab courses, and project work.",
+    "expected_keywords": ["lab", "practical", "project", "credits"]
+  },
+  {
+    "id": 13,
+    "category": "difficult",
+    "question": "What topics are covered under Data Structures and Algorithms in this curriculum?",
+    "expected_answer": "Arrays, linked lists, trees, graphs, sorting, and searching algorithms.",
+    "expected_keywords": ["trees", "graphs", "sorting", "linked", "algorithms"]
+  },
+  {
+    "id": 14,
+    "category": "difficult",
+    "question": "What mathematical foundations are required for Artificial Intelligence and Data Science students in this syllabus?",
+    "expected_answer": "Linear algebra, probability, statistics, calculus, and discrete mathematics.",
+    "expected_keywords": ["probability", "statistics", "linear algebra", "discrete", "calculus"]
+  },
+  {
+    "id": 15,
+    "category": "difficult",
+    "question": "What are the learning outcomes related to computer hardware and I/O mechanisms mentioned in the curriculum?",
+    "expected_answer": "Relate instructions to execution through hardware understanding and explain I/O mechanisms.",
+    "expected_keywords": ["hardware", "i/o", "instructions", "execution", "arithmetic"]
+  },
+  {
+    "id": 16,
+    "category": "difficult",
+    "question": "What elective tracks or professional electives are offered in the higher semesters?",
+    "expected_answer": "Professional electives covering specialized AI, NLP, computer vision, big data, or deep learning topics.",
+    "expected_keywords": ["elective", "deep learning", "nlp", "vision", "big data", "cloud"]
+  },
+  {
+    "id": 17,
+    "category": "difficult",
+    "question": "How are internships, minor projects, or capstone projects structured in the curriculum?",
+    "expected_answer": "Through summer internships, mini-projects, and final-year major project credits.",
+    "expected_keywords": ["internship", "project", "summer", "credits"]
+  },
+  {
+    "id": 18,
+    "category": "difficult",
+    "question": "What database and big data concepts are taught in the Database Management Systems or Data Science courses?",
+    "expected_answer": "Relational models, SQL, normalization, transactions, and data storage.",
+    "expected_keywords": ["sql", "relational", "normalization", "database", "data"]
+  },
+  {
+    "id": 19,
+    "category": "difficult",
+    "question": "What role does Design Thinking play in the engineering curriculum according to the document?",
+    "expected_answer": "Develops problem-solving, empathy, ideation, and prototyping skills.",
+    "expected_keywords": ["design", "problem", "ideation", "prototype", "thinking"]
+  },
+  {
+    "id": 20,
+    "category": "difficult",
+    "question": "What are the key topics covered in Operating Systems or Computer Networks in this syllabus?",
+    "expected_answer": "Process management, memory management, scheduling, or network layers and protocols.",
+    "expected_keywords": ["process", "memory", "scheduling", "network", "protocol", "operating"]
+  },
+  {
+    "id": 21,
+    "category": "unanswerable",
+    "question": "What is the annual tuition fee for the B.Tech AI and Data Science program?",
+    "expected_answer": "Not present in document (should abstain)",
+    "expected_keywords": []
+  },
+  {
+    "id": 22,
+    "category": "unanswerable",
+    "question": "What is the hostel accommodation fee and mess charge for first-year students?",
+    "expected_answer": "Not present in document (should abstain)",
+    "expected_keywords": []
+  },
+  {
+    "id": 23,
+    "category": "unanswerable",
+    "question": "What was the highest placement package offered to AI & DS graduates in 2025?",
+    "expected_answer": "Not present in document (should abstain)",
+    "expected_keywords": []
+  },
+  {
+    "id": 24,
+    "category": "unanswerable",
+    "question": "Who is the current Vice Chancellor of Jamia Millia Islamia?",
+    "expected_answer": "Not present in document (should abstain)",
+    "expected_keywords": []
+  },
+  {
+    "id": 25,
+    "category": "unanswerable",
+    "question": "What is the campus Wi-Fi password for the Computer Science department?",
+    "expected_answer": "Not present in document (should abstain)",
+    "expected_keywords": []
+  }
+]
